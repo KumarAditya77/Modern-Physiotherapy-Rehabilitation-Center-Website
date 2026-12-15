@@ -2,6 +2,11 @@
 
 A responsive frontend web application for **PhysioCare Rehabilitation Center**, built with **React**, **Vite**, **React Router DOM**, **Lucide React**, and custom **CSS3**.
 
+## Live Deployment
+
+- **Website**: https://modern-physiotherapy-rehabilitation.vercel.app/
+- **Appointment Form**: https://modern-physiotherapy-rehabilitation.vercel.app/contact#appointment-form
+
 ## Overview
 
 The application presents a three-page clinic website focused on physiotherapy services, clinical care philosophy, team profiles, facility highlights, and patient appointment enquiries.
