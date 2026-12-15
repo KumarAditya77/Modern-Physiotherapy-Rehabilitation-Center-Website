@@ -1,0 +1,68 @@
+.appointment-cta {
+  padding-block: 72px;
+}
+
+.appointment-cta__box {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #065d67 100%);
+  border-radius: var(--radius-xl);
+  padding: 56px 48px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  box-shadow: 0 20px 44px rgba(8, 127, 140, 0.22);
+}
+
+.appointment-cta__content {
+  max-width: 620px;
+}
+
+.appointment-cta__eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-secondary);
+  margin-bottom: 12px;
+}
+
+.appointment-cta__title {
+  font-size: clamp(1.7rem, 2.8vw, 2.35rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.appointment-cta__description {
+  font-size: 1.04rem;
+  color: #e4f4f2;
+  line-height: 1.65;
+}
+
+.appointment-cta__action {
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .appointment-cta__box {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 28px;
+  }
+}
+
+@media (max-width: 540px) {
+  .appointment-cta {
+    padding-block: 52px;
+  }
+
+  .appointment-cta__action {
+    width: 100%;
+  }
+
+  .appointment-cta__action .btn {
+    width: 100%;
+  }
+}

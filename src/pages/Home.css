@@ -1,0 +1,179 @@
+.home-about__grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 52px;
+}
+
+.home-about__media {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+  aspect-ratio: 4 / 3;
+}
+
+.home-about__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-about__content .eyebrow {
+  margin-bottom: 14px;
+}
+
+.home-about__title {
+  font-size: clamp(1.7rem, 2.7vw, 2.3rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.home-about__lead {
+  font-size: 1.03rem;
+  color: var(--color-text-muted);
+  line-height: 1.72;
+  margin-bottom: 16px;
+}
+
+.home-about__pillars {
+  display: grid;
+  gap: 12px;
+  margin-block: 22px 28px;
+}
+
+.home-about__pillar {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.home-about__pillar-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.approach-card {
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.approach-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.approach-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-secondary);
+  color: var(--color-primary-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.approach-card__step {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  background-color: var(--color-secondary-soft);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.approach-card__title {
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+
+.approach-card__text {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+.testimonials-carousel__viewport {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.testimonials-carousel__controls {
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.testimonials-carousel__btn {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.testimonials-carousel__btn:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.testimonials-carousel__dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.testimonials-carousel__dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background-color: var(--color-border-strong);
+  cursor: pointer;
+  transition:
+    width var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.testimonials-carousel__dot--active {
+  width: 26px;
+  background-color: var(--color-primary);
+}
+
+@media (max-width: 960px) {
+  .home-about__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-carousel__viewport {
+    grid-template-columns: 1fr;
+  }
+}
